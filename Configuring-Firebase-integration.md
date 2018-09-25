@@ -23,4 +23,4 @@ var config = {
 ```
 
 Finally, click at Develop > Database > Create database > start in test mode > enable
-<span color="red">Warning!</span> : test mode will start with rules that allows anyone to read from and write to your database. For more information on how to configure rules, head to : https://firebase.google.com/docs/database/security/quickstart
+<span style=“color:red;”>Warning!</span> : test mode will start with rules that allows anyone to read from and write to your database. For more information on how to configure rules, head to : https://firebase.google.com/docs/database/security/quickstart
