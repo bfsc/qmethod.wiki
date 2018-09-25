@@ -10,4 +10,4 @@ Edit the **statements.xml** file located at **settings** folder.
 	<statement id="5">Statement example 5.</statement>
 </statements>
 ```
-You may add a statement by adding a line with `<statement id="Define your statement id here">Define your statement text here</statement>`.
+You may add a statement by adding a line with `<statement id="Define your statement id here">Define your statement text here</statement>`. You can delete or customize existing statement lines.
