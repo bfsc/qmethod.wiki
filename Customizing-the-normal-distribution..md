@@ -12,8 +12,8 @@ Edit the file **map.xml** located at **settings** folder.
         <column id="-3" colour="#E82A2A">2</column>
 </map>
 ```
-`colour="..."` defines color of the column panel;
-`id="..."` defines the label of the column panel;
-The number within `<column>` tag defines how many statements the column will hold.
+`colour="..."` defines color of the column panel;  
+`id="..."` defines the label of the column panel;  
+The number within `<column>` tag defines how many statements the column will hold.  
 Adding or removing `<column>` effectively adds or removes columns from the normal distribution.
-Note that to go to the next step, the user have to complete the normal distribution by distributing (sorting) the statements. To complete the normal distribution defined on this example, the user has to distribute (2+6+10)x2 + 14 = 50 statements. So you would have to provide 50 statements to the user beforehand. (statements are defined at settings/statements.xml, for more information, see [https://github.com/bfsc/qmethod/wiki/Customizing-statements](Customizing statements)).
+Note that to go to the next step, the user have to complete the normal distribution by distributing (sorting) the statements. To complete the normal distribution defined on this example, the user has to distribute (2+6+10)x2 + 14 = 50 statements, so you would have to provide the user with 50 statements beforehand. Statements are defined at settings/statements.xml. For more information about statements, see [Customizing statements](https://github.com/bfsc/qmethod/wiki/Customizing-statements).
